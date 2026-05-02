@@ -1,0 +1,390 @@
+<!doctype html>
+
+<html data-bs-theme="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>GROW UP ATHLETIC | Loja</title>
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="/node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;900&amp;family=Manrope:wght@400;600;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Header -->
+    <header class="header-main fixed-top py-3">
+      <div
+        class="container-fluid px-4 d-flex align-items-center justify-content-between"
+      >
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn p-0 text-primary-orange"
+            data-bs-target="#menuDrawer"
+            data-bs-toggle="offcanvas"
+            type="button"
+          >
+            <span class="material-symbols-outlined fs-2">menu</span>
+          </button>
+          <h1
+            class="h4 mb-0 fw-black text-primary-orange fst-italic tracking-tighter d-none d-sm-block"
+          >
+            GROW UP
+          </h1>
+        </div>
+        <h1
+          class="h4 mb-0 fw-black text-primary-orange fst-italic tracking-tighter d-block d-sm-none"
+        >
+          GROW UP
+        </h1>
+        <div class="d-flex align-items-center gap-4">
+          <nav class="d-none d-lg-flex gap-4">
+            <a
+              class="text-decoration-none text-secondary small fw-bold text-uppercase"
+              href="#"
+              >Início</a
+            >
+            <a
+              class="text-decoration-none text-primary-orange small fw-bold text-uppercase"
+              href="#"
+              >Loja</a
+            >
+          </nav>
+          <button
+            class="btn p-0 text-primary-orange position-relative"
+            data-bs-target="#cartDrawer"
+            data-bs-toggle="offcanvas"
+            type="button"
+          >
+            <span class="material-symbols-outlined fs-2">shopping_cart</span>
+            <span class="cart-badge" id="cart-badge-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- Menu Drawer -->
+    <div class="offcanvas offcanvas-start" id="menuDrawer" tabindex="-1">
+      <div class="offcanvas-header p-4">
+        <h5 class="offcanvas-title fw-black text-primary-orange fst-italic">
+          EXPLORAR
+        </h5>
+        <button
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+          type="button"
+        ></button>
+      </div>
+      <div class="offcanvas-body p-0">
+        <nav class="nav flex-column">
+          <div class="nav-link nav-link-custom">MASCULINO</div>
+          <div class="d-flex flex-column mb-3">
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('MASCULINO', 'TODOS')"
+              >Ver Todos</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('MASCULINO', 'BERMUDAS')"
+              >Bermudas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('MASCULINO', 'BLUSAS')"
+              >Blusas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('MASCULINO', 'CAMISAS')"
+              >Camisas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('MASCULINO', 'REGATAS')"
+              >Regatas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('MASCULINO', 'SHORTS')"
+              >Shorts</a
+            >
+          </div>
+          <div class="nav-link nav-link-custom">FEMININO</div>
+          <div class="d-flex flex-column mb-3">
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'TODOS')"
+              >Ver Todas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'BLUSAS')"
+              >Blusas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'CAMISAS')"
+              >Camisas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'CROPPED')"
+              >Cropped</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'MACACÕES')"
+              >Macacões</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'REGATAS')"
+              >Regatas</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'SHORT + TOP')"
+              >Short + Top</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'LEGGING + TOP')"
+              >Legging + Top</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('FEMININO', 'BERMUDA + TOP')"
+              >Bermuda + Top</a
+            >
+          </div>
+          <div class="nav-link nav-link-custom">PLUS SIZE</div>
+          <div class="d-flex flex-column mb-3">
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('PLUS SIZE', 'TODOS')"
+              >Ver Todos</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('PLUS SIZE', 'BERMUDA')"
+              >Bermuda</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('PLUS SIZE', 'LEGGING + TOP')"
+              >Legging + Top</a
+            >
+            <a
+              class="nav-link-sub"
+              href="#"
+              onclick="handleCategoryClick('PLUS SIZE', 'BERMUDA + TOP')"
+              >Bermuda + Top</a
+            >
+          </div>
+          <div class="nav-link nav-link-custom">PERSONAL TRAINER</div>
+          <div class="d-flex flex-column mb-3">
+            <a class="nav-link-sub" href="leobigode.html">Leo Bigode</a>
+            <a class="nav-link-sub" href="christian.html">Christian Michel</a>
+          </div>
+        </nav>
+        <div class="mt-auto p-4 border-top border-dark-subtle opacity-50">
+          <p class="small mb-0 text-secondary">
+            Grow Up Athletic — Performance sem limites.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- Cart Drawer -->
+    <div class="offcanvas offcanvas-end" id="cartDrawer" tabindex="-1">
+      <div class="offcanvas-header p-4">
+        <h5 class="offcanvas-title fw-black text-primary-orange fst-italic">
+          MEU CARRINHO
+        </h5>
+        <button
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+          type="button"
+        ></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column p-0">
+        <div
+          class="flex-grow-1 p-4 overflow-y-auto no-scrollbar"
+          id="cart-items-list"
+        ></div>
+        <div class="p-4 bg-dark-subtle">
+          <div class="d-flex justify-content-between mb-4">
+            <span class="text-secondary small fw-bold text-uppercase"
+              >Total</span
+            >
+            <span
+              class="text-primary-orange h4 mb-0 fw-black"
+              id="cart-total-price"
+              >R$ 0,00</span
+            >
+          </div>
+          <button
+            class="btn btn-whatsapp w-100 d-flex align-items-center justify-content-center gap-2"
+            onclick="finalizeWhatsApp()"
+          >
+            <svg
+              class="bi bi-whatsapp"
+              fill="currentColor"
+              height="20"
+              viewbox="0 0 16 16"
+              width="20"
+            >
+              <path
+                d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"
+              ></path>
+            </svg>
+            FINALIZAR VIA WHATSAPP
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Main Content -->
+    <main class="flex-grow-1" style="padding-top: 72px; padding-bottom: 80px>
+      <!-- Hero -->
+      <section class="hero-section">
+        <img alt="Hero" class="hero-img" src="/assets/img/banner.jpeg" />
+        <div class="hero-gradient"></div>
+        <div class="container px-4 position-relative">
+          <div class="max-w-700">
+            <h2
+              class="display-1 fw-black text-primary-orange fst-italic lh-1 mb-3"
+            >
+              GROW UP<br />ATHLETIC
+            </h2>
+            <p
+              class="h5 fw-bold text-uppercase tracking-widest text-light-emphasis"
+            >
+              Moda Fitness &amp; Acessórios de Alta Performance
+            </p>
+            <div
+              class="mt-4"
+              style="
+                width: 80px;
+                height: 6px;
+                background: var(--primary-orange);
+              "
+            ></div>
+          </div>
+        </div>
+      </section>
+      <!-- Navigation Tags -->
+      <section class="container px-4 py-4">
+        <div
+          class="d-flex gap-2 mb-3 overflow-x-auto no-scrollbar"
+          id="main-category-tags"
+        >
+          <button
+            class="filter-btn active"
+            onclick="handleCategoryClick('TODOS')"
+          >
+            TODOS
+          </button>
+          <button class="filter-btn" onclick="handleCategoryClick('MASCULINO')">
+            MASCULINO
+          </button>
+          <button class="filter-btn" onclick="handleCategoryClick('FEMININO')">
+            FEMININO
+          </button>
+          <button class="filter-btn" onclick="handleCategoryClick('PLUS SIZE')">
+            PLUS SIZE
+          </button>
+        </div>
+        <div
+          class="d-flex gap-2 overflow-x-auto no-scrollbar d-none"
+          id="sub-category-tags"
+        >
+          <!-- Dynamic sub-categories -->
+        </div>
+      </section>
+      <!-- Product Grid -->
+      <section class="container px-4 mt-2">
+        <div class="row g-4" id="product-grid"></div>
+      </section>
+    </main>
+    <!-- Bottom Nav (Mobile) -->
+    <nav class="bottom-nav d-lg-none">
+      <div class="container-fluid d-flex justify-content-around">
+        <a
+          class="bottom-nav-item active d-flex flex-column align-items-center"
+          href="#"
+          onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        >
+          <span class="material-symbols-outlined">home</span>
+          <span>Início</span>
+        </a>
+        <a
+          class="bottom-nav-item d-flex flex-column align-items-center"
+          href="#"
+          onclick="
+            document
+              .getElementById('product-grid')
+              .scrollIntoView({ behavior: 'smooth' })
+          "
+        >
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span>Loja</span>
+        </a>
+        <a
+          class="bottom-nav-item d-flex flex-column align-items-center"
+          data-bs-target="#cartDrawer"
+          data-bs-toggle="offcanvas"
+          href="#"
+        >
+          <span class="material-symbols-outlined">shopping_cart</span>
+          <span>Carrinho</span>
+        </a>
+      </div>
+    </nav>
+    <!-- Product Modal -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              type="button"
+            ></button>
+          </div>
+          <div class="modal-body p-4" id="modal-body-content"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="mt-auto bg-neutral-950 text-center text-sm text-neutral-400 py-4">
+      © 2026 Grow Up Athletic — Todos os direitos reservados
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
